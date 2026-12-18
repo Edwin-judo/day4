@@ -1,0 +1,19 @@
+<div class="container text-center">
+  <div class="row">
+    @for (item of cards; track item.id) {
+      <div class="col">
+      <div class="card" style="width: 18rem;">
+  <img src="{{item.image}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{item.title}}</h5>
+    <p class="card-text">{{item.description}}</p>
+    <a [routerLink]="['/products',item.id]" class="btn btn-primary">BUY NOW!</a>
+  </div>
+</div>
+    </div>
+} @empty {
+  <li>There are no items.</li>
+}
+  
+  </div>
+</div>
